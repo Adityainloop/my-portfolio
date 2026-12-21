@@ -1594,6 +1594,14 @@
       }
     }
 
+      .project-thumb.has-img { background:#0d1a2e; }
+    .project-thumb.has-img img { width:100%; height:100%; display:block; }
+    .project-thumb.has-img::after { display:none; }
+    .social-row { flex-wrap:wrap; }
+      .pub-group { margin:2rem 0 0.5rem; font-size:1.2rem; color:var(--text3); }
+    .pub-item { padding:1.3rem 0; border-bottom:1px solid rgba(59,130,246,0.2); }
+    .pub-item h3 { font-size:1.05rem; line-height:1.45; margin-bottom:0.35rem; }
+    .pub-item p { font-size:0.9rem; color:var(--text3); }
   </style>
 </head>
 
@@ -1694,6 +1702,7 @@
           Projects
         </a>
       </li>
+      <li><a href="#publications">Publications</a></li>
 
       <li>
         <a
@@ -1810,9 +1819,7 @@
 
         <div>
 
-          <div class="stat-value">
-            8<span>+</span>
-          </div>
+          <div class="stat-value">13</div>
 
           <div class="stat-label">
             Projects
@@ -1823,9 +1830,7 @@
 
         <div>
 
-          <div class="stat-value">
-            3
-          </div>
+          <div class="stat-value">5</div>
 
           <div class="stat-label">
             Research Papers
@@ -1922,7 +1927,7 @@
         <div class="about-img-card">
 
           <img
-            src="photo.jpg"
+            src="images/about.jpg" style="object-fit:cover;object-position:0% center"
             alt="Aditya Dalvi"
           />
 
@@ -2058,8 +2063,8 @@
               Personal Email:
             </strong>
 
-            <a href="mailto:ad5264373@gmail.com">
-              ad5264373@gmail.com
+            <a href="mailto:adityadalvi.connect@gmail.com">
+              adityadalvi.connect@gmail.com
             </a>
 
           </li>
@@ -2113,9 +2118,7 @@
 
         <div class="ach-desc">
 
-          Two research papers have been published/presented
-          through international conferences. One of these papers
-          is currently being taken forward for journal publication.
+          Research presented and published through international conferences, a symposium, and a Springer journal acceptance. See Publications and Patents below.
 
         </div>
 
@@ -2208,6 +2211,12 @@
       </div>
 
 
+
+      <div class="ach-card reveal">
+        <div class="ach-icon">🚗</div>
+        <div class="ach-title">Certified Ready Engineer — Automobile Design</div>
+        <div class="ach-desc">Tata Technologies. Awarded after the assessment of its Ready Engineer program, which covers the automotive industry and the use of CAD in product development.</div>
+      </div>
 
       <div class="ach-card reveal">
 
@@ -2321,7 +2330,7 @@
       <div class="skill-card reveal">
 
         <div class="skill-card-title">
-          📐 CAD Software
+          📐 CAD Software &amp; Simulation
         </div>
 
         <div class="badges-row">
@@ -2337,14 +2346,7 @@
           <span class="badge">
             Fusion 360
           </span>
-
-          <span class="badge">
-            CAD Modelling
-          </span>
-
-          <span class="badge">
-            Assembly Design
-          </span>
+          <span class="badge">Ansys Software</span>
 
         </div>
 
@@ -2353,32 +2355,6 @@
 
 
       <!-- SIMULATION -->
-
-      <div class="skill-card reveal">
-
-        <div class="skill-card-title">
-          🔬 Simulation & CAE
-        </div>
-
-        <div class="badges-row">
-
-          <span class="badge">
-            ANSYS Mechanical
-          </span>
-
-          <span class="badge">
-            ANSYS Workbench
-          </span>
-
-          <span class="badge">
-            FEA
-          </span>
-
-        </div>
-
-      </div>
-
-
 
       <!-- ENGINEERING -->
 
@@ -2422,40 +2398,6 @@
 
       <!-- ENGINEERING SOFTWARE -->
 
-      <div class="skill-card reveal">
-
-        <div class="skill-card-title">
-          🤖 Engineering Automation
-        </div>
-
-        <div class="badges-row">
-
-          <span class="badge">
-            pythonOCC
-          </span>
-
-          <span class="badge">
-            3D CAD Automation
-          </span>
-
-          <span class="badge">
-            CAD Data Processing
-          </span>
-
-          <span class="badge">
-            Engineering Data Analysis
-          </span>
-
-          <span class="badge">
-            AI/ML for Engineering
-          </span>
-
-        </div>
-
-      </div>
-
-
-
       <!-- DEVELOPMENT -->
 
       <div class="skill-card reveal">
@@ -2487,12 +2429,10 @@
           </span>
 
           <span class="badge">
-            Node.js
-          </span>
-
-          <span class="badge">
             Firebase
           </span>
+          <span class="badge">pythonOCC</span>
+          <span class="badge">3D CAD Automation</span>
 
         </div>
 
@@ -2643,9 +2583,7 @@
 
       <div class="project-card reveal">
 
-        <div class="project-thumb">
-          🛍️🛒
-        </div>
+        <div class="project-thumb has-img"><img src="images/dealscout.jpg" alt="DealScout" loading="lazy" style="object-fit:cover;object-position:center"></div>
 
         <div class="project-body">
 
@@ -2708,9 +2646,7 @@
 
       <div class="project-card reveal">
 
-        <div class="project-thumb">
-          🚧🛣️
-        </div>
+        <div class="project-thumb has-img"><img src="images/roadtrace.jpg" alt="ROADTRACE" loading="lazy" style="object-fit:cover;object-position:top"></div>
 
         <div class="project-body">
 
@@ -2782,9 +2718,7 @@
 
       <div class="project-card reveal">
 
-        <div class="project-thumb">
-          🖱️
-        </div>
+        <div class="project-thumb has-img"><img src="images/smart-mouse.jpg" alt="Smart Mouse — Fatigue" loading="lazy" style="object-fit:cover"></div>
 
         <div class="project-body">
 
@@ -2840,9 +2774,7 @@
 
       <div class="project-card reveal">
 
-        <div class="project-thumb">
-          ⚡💡
-        </div>
+        <div class="project-thumb has-img"><img src="images/footstep.jpg" alt="Human Footstep" loading="lazy" style="object-fit:cover;object-position:center"></div>
 
         <div class="project-body">
 
@@ -2892,9 +2824,7 @@
 
       <div class="project-card reveal">
 
-        <div class="project-thumb">
-          🧩🤖
-        </div>
+        <div class="project-thumb has-img"><img src="images/cad-assembly.jpg" alt="AI-Based Automatic CAD" loading="lazy" style="object-fit:contain"></div>
 
         <div class="project-body">
 
@@ -2948,68 +2878,13 @@
            PROJECT 7
       ================================================== -->
 
-      <div class="project-card reveal">
-
-        <div class="project-thumb">
-          🌊📊
-        </div>
-
-        <div class="project-body">
-
-          <div class="project-header">
-
-            <h3 class="project-title">
-              Smart Fluid Analyzer
-            </h3>
-
-          </div>
-
-
-          <p class="project-desc">
-
-            An engineering-oriented software project focused on
-            analysing fluid-related data and presenting useful
-            results through computational analysis and
-            visualization.
-
-          </p>
-
-
-          <div class="project-tags-row">
-
-            <span class="project-tag">
-              Python
-            </span>
-
-            <span class="project-tag">
-              NumPy
-            </span>
-
-            <span class="project-tag">
-              Pandas
-            </span>
-
-            <span class="project-tag">
-              Matplotlib
-            </span>
-
-          </div>
-
-        </div>
-
-      </div>
-
-
-
       <!-- =================================================
            PROJECT 8
       ================================================== -->
 
       <div class="project-card reveal">
 
-        <div class="project-thumb">
-          🔥⚙️
-        </div>
+        <div class="project-thumb has-img"><img src="images/induction.jpg" alt="Thermodynamic Optimization" loading="lazy" style="object-fit:cover;object-position:top"></div>
 
         <div class="project-body">
 
@@ -3057,6 +2932,60 @@
       </div>
 
 
+    
+      <div class="project-card reveal">
+        <div class="project-thumb has-img"><img src="images/hydraulic.jpg" alt="Hydraulic Actuator Performance Framework" loading="lazy" style="object-fit:cover;object-position:top"></div>
+        <div class="project-body">
+          <div class="project-header"><h3 class="project-title">Hydraulic Actuator Performance Framework</h3></div>
+          <p class="project-desc">A Python tool that studies how pump pressure and fluid viscosity affect actuator performance, calculating flow rate, Reynolds number, head loss, piston velocity, response time, power and efficiency.</p>
+          <div class="project-tags-row"><span class="project-tag">Python</span><span class="project-tag">Tkinter</span><span class="project-tag">NumPy</span><span class="project-tag">Matplotlib</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb has-img"><img src="images/toolwear.jpg" alt="Cutting Tool Wear: Surface Roughness &amp; Microhardness" loading="lazy" style="object-fit:cover;object-position:center"></div>
+        <div class="project-body">
+          <div class="project-header"><h3 class="project-title">Cutting Tool Wear: Surface Roughness &amp; Microhardness</h3></div>
+          <p class="project-desc">Experimental investigation of how cutting tool wear influences the surface roughness and microhardness of a workpiece during lathe operations.</p>
+          <div class="project-tags-row"><span class="project-tag">Machining</span><span class="project-tag">Experimental</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb has-img"><img src="images/ev-chassis.jpg" alt="EV Ladder Chassis Material Screening" loading="lazy" style="object-fit:contain;object-position:center"></div>
+        <div class="project-body">
+          <div class="project-header"><h3 class="project-title">EV Ladder Chassis Material Screening</h3></div>
+          <p class="project-desc">Material selection and load-capacity screening of a fixed-geometry electric vehicle ladder chassis using FEA and design of experiments.</p>
+          <div class="project-tags-row"><span class="project-tag">FEA</span><span class="project-tag">DOE</span><span class="project-tag">Ansys</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb has-img"><img src="images/bicycle.jpg" alt="Lightweight Bicycle Frame Analysis" loading="lazy" style="object-fit:contain;object-position:center"></div>
+        <div class="project-body">
+          <div class="project-header"><h3 class="project-title">Lightweight Bicycle Frame Analysis</h3></div>
+          <p class="project-desc">Parametric finite element analysis of how material selection and wall thickness affect the structural performance of a bicycle frame.</p>
+          <div class="project-tags-row"><span class="project-tag">FEA</span><span class="project-tag">Ansys</span><span class="project-tag">Materials</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb has-img"><img src="images/compressor.jpg" alt="Compressor Cylinder Cooling-Fin Analysis" loading="lazy" style="object-fit:cover;object-position:center"></div>
+        <div class="project-body">
+          <div class="project-header"><h3 class="project-title">Compressor Cylinder Cooling-Fin Analysis</h3></div>
+          <p class="project-desc">Thermal management and cooling-fin analysis of a reciprocating air compressor cylinder.</p>
+          <div class="project-tags-row"><span class="project-tag">Thermal</span><span class="project-tag">Ansys</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb">🧠💬</div>
+        <div class="project-body">
+          <div class="project-header"><h3 class="project-title">Mental Health-Care Chatbot</h3></div>
+          <p class="project-desc">A mental health-care chatbot built with Python and C.</p>
+          <div class="project-tags-row"><span class="project-tag">Python</span><span class="project-tag">C</span><span class="project-tag">Chatbot</span></div>
+        </div>
+      </div>
     </div>
 
   </section>
@@ -3066,6 +2995,25 @@
   <!-- =======================================================
        CONTACT
   ======================================================== -->
+
+  <section id="publications">
+    <div class="section-label">Research Output</div>
+    <h2 class="section-title">Publications and Patents</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Conference papers, journal work and a filed patent.</p>
+    <h3 class="pub-group">Publications</h3>
+    <div class="pub-list">
+      <article class="pub-item reveal"><h3>A Computational Framework for Predicting Hydraulic Actuator Performance under Variable Fluid Properties</h3><p>SEATS-2026 · Springer Lecture Notes in Mechanical Engineering · 11 Sep 2026</p></article>
+      <article class="pub-item reveal"><h3>Parametric Finite Element Analysis of a Lightweight Bicycle Frame: Effect of Material Selection and Wall Thickness on Structural Performance</h3><p>Symposium on Futuristic Adhesive Materials for Defense Applications, DIAT (DU) Pune · Adhesion Society of India · 18 Dec 2026</p></article>
+      <article class="pub-item reveal"><h3>Investigation on Hybrid Footstep and Vehicular Pressure Energy Harvesting System with Advanced Storage Solutions</h3><p>Springer journal, publication acceptance (ICCIC 2025 Volume 2 CST) · 18 Aug 2026</p></article>
+      <article class="pub-item reveal"><h3>A Smart Mouse Interface for Detecting Mental Fatigue</h3><p>ICIRSD-2025 · 31 Oct 2025 · ISBN 978-93-344-3977-9</p></article>
+      <article class="pub-item reveal"><h3>Investigation on Hybrid Footstep and Vehicular Pressure Energy Harvesting System with Advanced Storage Solutions</h3><p>Conference paper, ICIRSD-2025 · 30 Oct 2025 · ISBN 978-93-344-3977-9</p></article>
+    </div>
+    <h3 class="pub-group">Patent</h3>
+    <div class="pub-list">
+      <article class="pub-item reveal"><h3>Smart Mouse</h3><p>Filed through VIT Pune’s IPR cell, for a fatigue and health monitoring system.</p></article>
+    </div>
+  </section>
 
   <section id="contact">
 
@@ -3149,7 +3097,7 @@
         <!-- PERSONAL EMAIL -->
 
         <a
-          href="mailto:ad5264373@gmail.com"
+          href="mailto:adityadalvi.connect@gmail.com"
           class="contact-item"
         >
 
@@ -3164,7 +3112,7 @@
             </div>
 
             <div class="contact-item-value">
-              ad5264373@gmail.com
+              adityadalvi.connect@gmail.com
             </div>
 
           </div>
@@ -3239,6 +3187,9 @@
               LinkedIn
 
             </a>
+            <a href="https://orcid.org/0009-0008-7492-6443" class="social-btn" target="_blank" rel="noopener">ORCID</a>
+            <a href="https://www.researchgate.net/profile/Aditya-Dalvi-7" class="social-btn" target="_blank" rel="noopener">ResearchGate</a>
+            <a href="https://www.instagram.com/adityadalvi.18?gwpx=c3N6Y2NidWZ2MXB1" class="social-btn" target="_blank" rel="noopener">Instagram</a>
 
 
           </div>
